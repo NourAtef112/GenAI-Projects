@@ -17,8 +17,6 @@
 
 I am a **Computer Engineering student at E-JUST** in Alexandria (graduating **March 2028**), working toward a career as an **AI/ML Engineer**. I have interned in **AI engineering** and **backend development**, and I work on projects that apply AI to real problems, from recommendation systems to education platforms.
 
-Outside of code: **electric guitar** (Pink Floyd and David Gilmour tones), **music production**, and **city building** in *Cities: Skylines 2*. I speak **Arabic, English, French and Japanese**.
-
 ### Highlights
 
 - **AI Engineer Intern, Sprints** — review, validation and export for a multi-agent AI study assistant
