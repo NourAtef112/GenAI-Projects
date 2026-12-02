@@ -25,8 +25,6 @@ Outside of code: **electric guitar** (Pink Floyd and David Gilmour tones), **mus
 - **Backend Intern, Decode Labs** — REST APIs with Node.js, Express, Prisma and JWT
 - **ChicFinder** — fashion recommendation with FashionCLIP, FAISS and LLM re-ranking
 - **EduOS** — AI school management platform with a gamified LMS
-- **Graduation project** — deep multimodal learning for the brain cancer pathway
-
 ### Tech Stack
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
