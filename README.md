@@ -15,7 +15,7 @@
 
 ## About Me
 
-I am a **Computer Engineering student at E-JUST** in Alexandria (graduating **March 2028**), working toward a career as an **AI/ML Engineer**. I am the **co-founder and CTO of an AI education startup** and **co-founder of an AI fashion-discovery platform**, and I have interned in **AI engineering** and **backend development**. I like building complete products and putting AI to work on real problems.
+I am a **Computer Engineering student at E-JUST** in Alexandria (graduating **March 2028**), working toward a career as an **AI/ML Engineer**. I have interned in **AI engineering** and **backend development**, and I work on projects that apply AI to real problems, from recommendation systems to education platforms.
 
 Outside of code: **electric guitar** (Pink Floyd and David Gilmour tones), **music production**, and **city building** in *Cities: Skylines 2*. I speak **Arabic, English, French and Japanese**.
 
@@ -25,6 +25,7 @@ Outside of code: **electric guitar** (Pink Floyd and David Gilmour tones), **mus
 - **Backend Intern, Decode Labs** — REST APIs with Node.js, Express, Prisma and JWT
 - **ChicFinder** — fashion recommendation with FashionCLIP, FAISS and LLM re-ranking
 - **EduOS** — AI school management platform with a gamified LMS
+
 ### Tech Stack
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
